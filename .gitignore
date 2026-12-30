@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.ips
+*.synced
+*.mobileprovision
+*.p12
+usage.json
